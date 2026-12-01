@@ -22,7 +22,7 @@
     "commander_damage": 1.0,
     "upgrade_cost": 1.0,
     "unlock_cost": 1.0,
-    "shop_price": 1.0
+    "shop_price": 2.0
   },
   "worlds": {},
   "levels": {}
