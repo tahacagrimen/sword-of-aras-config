@@ -24,6 +24,23 @@ Geri almak için değeri `1.0` yap. **Dosyayı silme**: silinirse oyuncularda so
 - Dünya numarası 1–5, bölüm numarası 1–120. Her dünyada 24 bölüm var.
 - Yazmadığın anahtar `1.0` sayılır.
 
+Şu an 1–12. bölümlerde `enemy_count` `0.75`: genel değer `2` olduğu için sonuç `1.5` (öğrenme eğrisi). Genel `enemy_count` değişirse bu bölümlerdeki sonuç da onunla değişir.
+
+## Zorunlu güncelleme
+
+```json
+"force_update": { "ios": "1.2.0" }
+```
+
+Oynamasına izin verilen **en eski** sürümü yazar. Daha eski sürümü olan oyuncu menüde "Oyunu güncelle" kartını görür ve App Store'dan güncellemeden oynayamaz. Süren savaş kesilmez, kart savaştan sonra gelir.
+
+- `"1.0.0"` kimseyi zorlamaz.
+- Yeni sürüm App Store'da **herkese açıldıktan sonra** yükselt. Mağazada olmayan bir sürüm yazarsan kimse oynayamaz.
+- Sürüm tırnak içinde yazılır. `1.10.0`, `1.9.0`'dan yenidir. Hatalı yazılan değer yok sayılır.
+- Yanlış yazdıysan eski değere döndür. Oyuncu internete bağlı olarak oyunu tekrar açınca kart kalkar.
+- 1.1.0 ve 1.2.0'ın 28 numaralı derlemesi bu ayarı tanımaz, onlar zorlanamaz.
+- `economy.v2.json` çıkarsa bu ayarı `v1` ve `v2` dosyalarının ikisinde de güncelle.
+
 ## Anahtarlar
 
 ### Genel, dünya ve bölümde kullanılabilir

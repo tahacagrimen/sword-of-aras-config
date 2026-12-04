@@ -1,4 +1,6 @@
 {
+  "force_update": { "ios": "1.0.0" },
+
   "global": {
     "enemy_count": 2,
     "enemy_hp": 1.0,
@@ -25,5 +27,18 @@
     "shop_price": 2.0
   },
   "worlds": {},
-  "levels": {}
+  "levels": {
+    "1": { "enemy_count": 0.75 },
+    "2": { "enemy_count": 0.75 },
+    "3": { "enemy_count": 0.75 },
+    "4": { "enemy_count": 0.75 },
+    "5": { "enemy_count": 0.75 },
+    "6": { "enemy_count": 0.75 },
+    "7": { "enemy_count": 0.75 },
+    "8": { "enemy_count": 0.75 },
+    "9": { "enemy_count": 0.75 },
+    "10": { "enemy_count": 0.75 },
+    "11": { "enemy_count": 0.75 },
+    "12": { "enemy_count": 0.75 }
+  }
 }
